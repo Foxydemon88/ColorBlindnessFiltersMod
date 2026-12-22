@@ -1,0 +1,23 @@
+# Build output and compiled dependencies
+/build/
+**/bin/
+**/obj/
+*.dll
+*.exe
+*.pdb
+*.zip
+
+# Local editor files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local game settings and logs
+/UserData/
+*.log
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
